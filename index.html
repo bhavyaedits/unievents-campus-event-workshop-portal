@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -30,22 +31,23 @@
 
     .container {
       width: 100%;
-      max-width: 700px;
+      max-width: 750px;
       text-align: center;
       padding: 55px 30px;
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.15);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
       border-radius: 22px;
+      box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
     }
 
     .logo {
-      font-size: 55px;
+      font-size: 60px;
       margin-bottom: 20px;
     }
 
     h1 {
-      font-size: clamp(36px, 7vw, 55px);
-      margin-bottom: 15px;
+      font-size: clamp(34px, 7vw, 55px);
+      margin-bottom: 18px;
     }
 
     h1 span {
@@ -55,25 +57,25 @@
     p {
       color: #d1d5db;
       font-size: 17px;
-      line-height: 1.7;
-      margin-bottom: 30px;
+      line-height: 1.8;
+      margin-bottom: 32px;
     }
 
     .button {
       display: inline-block;
-      padding: 15px 30px;
+      padding: 16px 32px;
       background: #3b82f6;
       color: white;
       text-decoration: none;
       border-radius: 10px;
       font-weight: bold;
       font-size: 16px;
-      transition: 0.2s;
+      transition: 0.3s;
     }
 
     .button:hover {
       background: #2563eb;
-      transform: translateY(-2px);
+      transform: translateY(-3px);
     }
 
     .features {
@@ -81,20 +83,35 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 12px;
-      margin-top: 35px;
+      margin-top: 38px;
     }
 
     .feature {
-      background: rgba(255,255,255,0.1);
-      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 13px 17px;
       border-radius: 9px;
       font-size: 14px;
     }
 
     footer {
-      margin-top: 40px;
+      margin-top: 42px;
       color: #9ca3af;
       font-size: 13px;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 40px 20px;
+      }
+
+      p {
+        font-size: 15px;
+      }
+
+      .button {
+        padding: 14px 22px;
+      }
     }
   </style>
 </head>
@@ -123,14 +140,24 @@
     </a>
 
     <div class="features">
-      <div class="feature">🎯 Campus Events</div>
-      <div class="feature">💡 Workshops</div>
-      <div class="feature">🚀 Learning Opportunities</div>
+
+      <div class="feature">
+        🎯 Campus Events
+      </div>
+
+      <div class="feature">
+        💡 Workshops
+      </div>
+
+      <div class="feature">
+        🚀 Learning Opportunities
+      </div>
+
     </div>
 
     <footer>
       UniEvents – Campus Event & Workshop Portal
-      <br><br>
+      <br>
       © 2026 UniEvents
     </footer>
 
